@@ -1,0 +1,5 @@
+/mnt/c/Users/mahes/Desktop/codes/VectorEditor/build/CMakeFiles/VectorEditor.dir
+/mnt/c/Users/mahes/Desktop/codes/VectorEditor/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/mahes/Desktop/codes/VectorEditor/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/mahes/Desktop/codes/VectorEditor/build/CMakeFiles/VectorEditor_autogen_timestamp_deps.dir
+/mnt/c/Users/mahes/Desktop/codes/VectorEditor/build/CMakeFiles/VectorEditor_autogen.dir

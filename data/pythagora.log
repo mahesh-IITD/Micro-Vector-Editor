@@ -1,0 +1,72 @@
+2026-03-16T07:57:34.958Z INFO Is remote: false
+2026-03-16T07:57:34.959Z INFO Starting Local. Installation path: c:\Users\mahes\codes\python
+2026-03-16T07:57:34.960Z INFO [MainProvider] Creating new MainProvider instance...
+2026-03-16T07:57:34.961Z INFO [TabsManager] Code view listener set up at initialization
+2026-03-16T07:57:34.962Z INFO Installation path exists: c:\Users\mahes\codes\python
+2026-03-16T07:57:34.963Z INFO Initializing database with URL: file:c:\Users\mahes\codes\python\pythagora-core\data\database\pythagora.db
+2026-03-16T07:57:34.966Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-03-16T07:57:34.969Z INFO Database initialized successfully
+2026-03-16T07:57:34.969Z INFO [Migration] Checking for database migration...
+2026-03-16T07:57:35.444Z INFO [Migration] No migration needed
+2026-03-16T07:57:47.831Z INFO Closing entire Pythagora extension...
+2026-03-16T07:57:47.835Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new aI (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:147949)
+    at r._remoteCall (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:154001)
+    at Proxy.i.<computed>.s.charCodeAt.i.<computed> (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:150796)
+    at Zm._doExecuteCommand (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:48120)
+    at Zm.executeCommand (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:47567)
+    at Object.executeCommand (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:608:129144)
+    at closeEntirePythagoraExtension (c:\Users\mahes\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+    at Object.deactivate (c:\Users\mahes\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+    at ck._deactivate (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:14479)
+    at file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12006
+    at Array.map (<anonymous>)
+    at ck._deactivateAll (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:11994)
+    at ck.terminate (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12345)
+    at r.terminate (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:500:1072)
+    at Fs (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:800:11700)
+    at MessagePortMain.<anonymous> (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/ce099c1ed2/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:800:8122)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+    at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}
+2026-03-30T14:45:11.516Z INFO Is remote: false
+2026-03-30T14:45:11.517Z INFO Starting Local. Installation path: c:\Users\mahes\codes\python
+2026-03-30T14:45:11.518Z INFO [MainProvider] Creating new MainProvider instance...
+2026-03-30T14:45:11.519Z INFO [TabsManager] Code view listener set up at initialization
+2026-03-30T14:45:11.519Z INFO Installation path exists: c:\Users\mahes\codes\python
+2026-03-30T14:45:11.520Z INFO Initializing database with URL: file:c:\Users\mahes\codes\python\pythagora-core\data\database\pythagora.db
+2026-03-30T14:45:11.522Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-03-30T14:45:11.523Z INFO Database initialized successfully
+2026-03-30T14:45:11.523Z INFO [Migration] Checking for database migration...
+2026-03-30T14:45:11.883Z INFO [Migration] No migration needed
+2026-03-31T09:28:50.844Z INFO Closing entire Pythagora extension...
+2026-03-31T09:28:50.848Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new bI (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:148227)
+    at r._remoteCall (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:154279)
+    at Proxy.i.<computed>.s.charCodeAt.i.<computed> (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:151074)
+    at dg._doExecuteCommand (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:48120)
+    at dg.executeCommand (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:47567)
+    at Object.executeCommand (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:618:135323)
+    at closeEntirePythagoraExtension (c:\Users\mahes\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+    at Object.deactivate (c:\Users\mahes\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+    at hk._deactivate (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:14479)
+    at file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12006
+    at Array.map (<anonymous>)
+    at hk._deactivateAll (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:11994)
+    at hk.terminate (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:498:12345)
+    at r.terminate (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:500:1072)
+    at Us (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:810:11700)
+    at MessagePortMain.<anonymous> (file:///c:/Users/mahes/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:810:8122)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+    at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}
